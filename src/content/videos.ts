@@ -3,6 +3,14 @@ import type { Video } from '../lib/youtube';
 
 export const savedVideos: Video[] = [
   {
+    "id": "2nbLwjbz918",
+    "title": "How to Make Better Decisions (Before It's Too Late)",
+    "url": "https://www.youtube.com/watch?v=2nbLwjbz918",
+    "published": "2026-12-04T01:30:28+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/2nbLwjbz918/hq720.jpg",
+    "fallback": "https://i.ytimg.com/vi/2nbLwjbz918/hqdefault.jpg"
+  },
+  {
     "id": "bBwLW1tY53k",
     "title": "Want to Be Luckier? Start Doing These 4 Things",
     "url": "https://www.youtube.com/watch?v=bBwLW1tY53k",
@@ -25,13 +33,5 @@ export const savedVideos: Video[] = [
     "published": "2026-11-13T01:30:15+00:00",
     "thumbnail": "https://i.ytimg.com/vi/07hM7ztELqM/hq720.jpg",
     "fallback": "https://i.ytimg.com/vi/07hM7ztELqM/hqdefault.jpg"
-  },
-  {
-    "id": "Wt5R0P-chqI",
-    "title": "How to Manage MONEY Like the WEALTHY (Even If You're Not Rich Yet)",
-    "url": "https://www.youtube.com/watch?v=Wt5R0P-chqI",
-    "published": "2026-11-06T00:00:07+00:00",
-    "thumbnail": "https://i.ytimg.com/vi/Wt5R0P-chqI/hq720.jpg",
-    "fallback": "https://i.ytimg.com/vi/Wt5R0P-chqI/hqdefault.jpg"
   }
 ];
