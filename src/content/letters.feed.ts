@@ -3,6 +3,12 @@ import type { FeedLetter } from '../lib/substack';
 
 export const feedLetters: FeedLetter[] = [
   {
+    "title": "How to win in 2027",
+    "excerpt": "Why not make this the year you actually change your life?",
+    "date": "2026-12-04",
+    "url": "https://awuraamadadson.substack.com/p/how-to-win-in-2027"
+  },
+  {
     "title": "You've Been Lied to About Manifestation.",
     "excerpt": "Here's What You Need to Know.",
     "date": "2026-11-27",
