@@ -29,7 +29,7 @@ export const resources: Resource[] = [
     description:
       'A space where your goals, habits, daily tasks and bigger visions come together, so the person you want to become becomes the person you are actively becoming, one little step at a time.',
     url: '/petalle',
-    image: '/images/petalle.jpg',
+    image: '/images/petalle-post.jpg',
     imagePosition: 'center 20%',
     cta: 'Explore Petalle',
   },
