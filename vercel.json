@@ -1,7 +1,8 @@
 {
   "redirects": [
     { "source": "/book", "destination": "/book/", "permanent": true },
-    { "source": "/about", "destination": "/#work", "permanent": true }
+    { "source": "/about", "destination": "/#work", "permanent": true },
+    { "source": "/more", "destination": "/resources", "permanent": true }
   ],
   "rewrites": [
     { "source": "/book/", "destination": "/book/index.html" },

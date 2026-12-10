@@ -7,7 +7,8 @@ import { ScrollManager } from './components/ScrollManager';
 import Home from './pages/Home';
 import Writing from './pages/Writing';
 import Portfolio from './pages/Portfolio';
-import More from './pages/More';
+import Resources from './pages/Resources';
+import Petalle from './pages/Petalle';
 import NotFound from './pages/NotFound';
 
 export default function App() {
@@ -31,7 +32,9 @@ export default function App() {
           <Route path="/about" element={<Navigate to="/#work" replace />} />
           <Route path="/writing" element={<Writing />} />
           <Route path="/portfolio" element={<Portfolio />} />
-          <Route path="/more" element={<More />} />
+          <Route path="/resources" element={<Resources />} />
+          <Route path="/more" element={<Navigate to="/resources" replace />} />
+          <Route path="/petalle" element={<Petalle />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

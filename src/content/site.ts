@@ -34,6 +34,11 @@ export const site = {
     url: '/book/',
     cover: '/images/book-cover-900.webp',
   },
+
+  petalle: {
+    // The "coming soon" page in src/pages/Petalle.tsx. Swap in Petalle's real link once it launches.
+    url: '/petalle',
+  },
 } as const;
 
 /**

@@ -120,7 +120,8 @@ html.motion .dimensions__cue-arrow { animation: cue-bob 2.2s var(--ease) infinit
 .book__cover:hover .frame img { transform: scale(1.025); }
 .book__copy p { margin: 0 0 34px; color: var(--ink-soft); line-height: 1.8; max-width: 24em; }
 
-/* 03 Writer */
+/* 04 Writer */
+.dim--writer { border-top: 1px solid var(--rule); }
 .writer { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(40px, 6vw, 104px); align-items: start; }
 .writer__photo { margin: 0; position: sticky; top: calc(var(--nav-h) + 24px); }
 .writer__photo .frame { box-shadow: 0 50px 90px -50px rgba(43, 34, 29, 0.55); }
@@ -145,7 +146,7 @@ html.motion .dimensions__cue-arrow { animation: cue-bob 2.2s var(--ease) infinit
 }
 .journal__meta span:first-child { color: var(--accent); }
 
-/* 04 Creator */
+/* 05 Creator */
 .dim--creator { background: var(--studio); color: var(--on-dark); }
 .dim--creator .eyebrow { color: var(--on-dark-muted); }
 .dim--creator .eyebrow__num { color: var(--accent-light); }
@@ -185,51 +186,28 @@ html.motion .dimensions__cue-arrow { animation: cue-bob 2.2s var(--ease) infinit
   font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-muted);
 }
 
-/* 05 Entrepreneur */
-.dim--entrepreneur { padding-bottom: var(--section); }
-.statement { font-size: clamp(2.5rem, 5.6vw, 5.4rem); line-height: 1.02; max-width: 14.5em; }
-.entre__row {
-  display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: end;
-  margin-top: clamp(48px, 6vw, 80px); padding-top: 36px; border-top: 1px solid var(--rule);
-}
-.entre__row p { margin: 0; color: var(--ink-soft); line-height: 1.8; max-width: 36em; }
-.entre__links { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+/* 03 Entrepreneur */
+.entre__photo { grid-column: 8 / span 5; display: block; }
+.entre__photo .frame { box-shadow: 0 50px 90px -50px rgba(43, 34, 29, 0.55); }
+.entre__photo .frame img { transition: transform 1.4s var(--ease); }
+.entre__photo:hover .frame img { transform: scale(1.02); }
 
-/* ---------- More From Me ---------- */
-.more { background: var(--ivory); padding: var(--section) 0; }
-.collection { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(40px, 7vw, 120px); row-gap: clamp(64px, 8vw, 120px); }
-.piece--offset { margin-top: clamp(80px, 13vw, 220px); }
-.more--page { padding-top: clamp(64px, 8vw, 120px); }
+/* ---------- Resources ---------- */
+.resources { padding: clamp(56px, 9vw, 140px) 0 var(--section); }
+.resources__head { padding-bottom: clamp(48px, 6vw, 88px); margin-bottom: clamp(48px, 6vw, 88px); border-bottom: 1px solid var(--rule); }
+.resources__head .lead { margin-top: 28px; max-width: 34em; }
+.resources__list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(64px, 8vw, 120px); }
+.resource { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 88px); align-items: center; }
+.resource .piece__caption { margin-top: 0; }
 .piece__image { display: block; }
 .piece__image .frame { border: 1px solid var(--rule); }
 .piece__image .frame img { transition: transform 1.6s var(--ease); }
-.piece:hover .piece__image .frame img { transform: scale(1.03); }
+.resource:hover .piece__image .frame img { transform: scale(1.03); }
 .piece__caption { margin-top: 30px; }
-.piece__no { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--accent); }
 .piece__kind { margin: 6px 0 14px; font-size: 0.64rem; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--ink-muted); }
 .piece__name { margin: 0 0 14px; font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 2.8vw, 2.6rem); line-height: 1.05; }
 .piece__desc { margin: 0 0 28px; color: var(--ink-soft); line-height: 1.8; max-width: 30em; }
 
-/* An "in the works" piece: a hairline sketch of the app on sand paper, in place of a screenshot. */
-.soon { background: var(--sand); }
-.soon__inner { position: absolute; inset: 0; display: grid; place-items: center; }
-.soon__phone {
-  height: 78%; aspect-ratio: 9 / 18; padding: 12% 9% 0; border: 1px solid var(--taupe); border-radius: 22px;
-  display: flex; flex-direction: column; gap: 9%; background: var(--ivory);
-  box-shadow: 0 30px 50px -36px rgba(43, 34, 29, 0.45);
-}
-.soon__line { display: block; height: 4px; border-radius: 2px; background: var(--beige); }
-.soon__line--short { width: 45%; height: 6px; background: var(--taupe); opacity: 0.55; }
-.soon__line--mid { width: 70%; }
-.soon__row { display: flex; align-items: center; gap: 7px; min-width: 0; }
-.soon__box { flex: none; width: 9px; height: 9px; border: 1px solid var(--taupe); border-radius: 2px; }
-.soon__label { font-family: var(--serif); font-style: italic; font-size: clamp(0.62rem, 0.9vw, 0.82rem); line-height: 1.1; color: var(--ink-soft); }
-.soon__note { position: absolute; margin: 0; }
-.soon__note--top {
-  top: clamp(16px, 2.4vw, 26px); left: clamp(18px, 2.6vw, 30px);
-  font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent);
-}
-.piece--soon .piece__kind { color: var(--accent); }
 
 /* ---------- Speaking ---------- */
 .speaking { background: var(--ivory); border-top: 1px solid var(--rule); padding: var(--section) 0; text-align: center; }
@@ -282,9 +260,8 @@ html.motion .dimensions__cue-arrow { animation: cue-bob 2.2s var(--ease) infinit
   .writer { grid-template-columns: 1fr; }
   .writer__photo { position: static; max-width: 440px; }
 
-  .entre__row { grid-template-columns: 1fr; }
-  .collection { grid-template-columns: 1fr; }
-  .piece--offset { margin-top: 0; }
+  .entre__photo { grid-column: 1 / -1; margin-top: 56px; max-width: 520px; }
+  .resource { grid-template-columns: 1fr; }
 
   .contact__grid { grid-template-columns: 1fr; }
   .contact__intro { position: static; }
@@ -304,7 +281,6 @@ html.motion .dimensions__cue-arrow { animation: cue-bob 2.2s var(--ease) infinit
   .videos__list { gap: 32px; }
   .video, .video:nth-child(2) { width: 100%; max-width: 300px; justify-self: center; }
   .piece__image { max-width: 300px; margin: 0 auto; }
-  .soon__phone { border-radius: 16px; }
   .speaking__list { flex-direction: column; align-items: center; gap: 12px; font-size: 1.2rem; }
   .speaking__list li + li::before { display: none; }
 }

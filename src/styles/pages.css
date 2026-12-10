@@ -115,9 +115,21 @@ html.is-studio, html.is-studio body, .page--studio { background: var(--studio); 
 .notfound { padding-top: clamp(80px, 12vw, 180px); padding-bottom: var(--section); }
 .notfound .lead { margin: 28px 0 40px; }
 
+/* ---------- Petalle: coming soon ---------- */
+.petalle-soon {
+  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(40px, 6vw, 104px); align-items: center;
+  padding-top: clamp(56px, 9vw, 140px); padding-bottom: var(--section);
+}
+.petalle-soon .lead { margin: 28px 0 20px; max-width: 30em; }
+.petalle-soon__note { margin: 0 0 36px; color: var(--ink-soft); line-height: 1.8; max-width: 32em; }
+.petalle-soon__links { display: flex; flex-wrap: wrap; gap: 20px 40px; }
+.petalle-soon__photo .frame { box-shadow: 0 50px 90px -50px rgba(43, 34, 29, 0.55); }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .writing__head { grid-template-columns: 1fr; gap: 28px; }
+  .petalle-soon { grid-template-columns: 1fr; }
+  .petalle-soon__photo { max-width: 440px; }
   .writing__book-grid { grid-template-columns: 1fr; }
   .writing__cover { max-width: 300px; }
   .project, .project--rev { grid-template-columns: 1fr; }

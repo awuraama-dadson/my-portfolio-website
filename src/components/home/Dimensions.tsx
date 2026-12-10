@@ -45,9 +45,9 @@ export function Dimensions() {
 
       <Engineer />
       <Author />
+      <Entrepreneur />
       <Writer />
       <Creator />
-      <Entrepreneur />
     </section>
   );
 }
@@ -129,7 +129,7 @@ function Writer() {
 
         <div className="writer__body">
           <Reveal>
-            <Eyebrow num="03">The Writer</Eyebrow>
+            <Eyebrow num="04">The Writer</Eyebrow>
             <h3 id="dim-writer" className="display-3">
               The Becoming <em>Letter</em>
             </h3>
@@ -171,7 +171,7 @@ function Creator() {
     <article className="dim dim--creator" aria-labelledby="dim-creator">
       <div className="container dim__grid">
         <Reveal className="dim__text">
-          <Eyebrow num="04">The Creator</Eyebrow>
+          <Eyebrow num="05">The Creator</Eyebrow>
           <h3 id="dim-creator" className="display-3">
             Welcome to <em>The Becoming.</em>
           </h3>
@@ -241,27 +241,31 @@ function VideoCards() {
 function Entrepreneur() {
   return (
     <article className="dim dim--entrepreneur" aria-labelledby="dim-entrepreneur">
-      <div className="container">
-        <Reveal>
-          <Eyebrow num="05">The Entrepreneur</Eyebrow>
-          <h3 id="dim-entrepreneur" className="statement">
-            I have a soft spot for ideas and I <em>turn them into projects.</em>
+      <div className="container dim__grid">
+        <Reveal className="dim__text">
+          <Eyebrow num="03">The Entrepreneur</Eyebrow>
+          <h3 id="dim-entrepreneur" className="display-3">
+            Meet <em>Petalle.</em>
           </h3>
+          <p>
+            I don't just love using tools to figure life out; I love building them too! Meet <em>Petalle</em>, a
+            personal growth and productivity web app I'm creating to help people bring a little more intention to the
+            way they live. Think of it as a space where your goals, habits, daily tasks, and bigger visions come
+            together, making it easier to turn the person you want to become into the person you're actively
+            becoming. Because growth isn't just about dreaming up a better life; it's about building it, one little
+            step at a time.
+          </p>
+          <ArrowLink to={site.petalle.url}>Explore Petalle</ArrowLink>
         </Reveal>
-        <div className="entre__row">
-          <Reveal delay={100}>
-            <p>
-              From building digital brands and creating products to experimenting with new business ventures, I love
-              bringing things to life and figuring out how to make them work. I'm a digital entrepreneur, serial idea
-              enthusiast, and firm believer that there's always room to create something interesting. Explore some of
-              my creations.
-            </p>
-          </Reveal>
-          <Reveal delay={200} className="entre__links">
-            <ArrowLink to="https://pluglie.com/">Visit Pluglie</ArrowLink>
-            <ArrowLink to="/more">Explore my creations</ArrowLink>
-          </Reveal>
-        </div>
+        <a className="entre__photo" href={site.petalle.url} aria-label="Explore Petalle">
+          <ImageFrame
+            src="/images/petalle.jpg"
+            srcSet="/images/petalle-800.jpg 800w, /images/petalle.jpg 1200w"
+            sizes="(max-width: 960px) 90vw, 40vw"
+            alt="The Petalle app open on a laptop in a café, showing today's three tasks"
+            ratio="4 / 5"
+          />
+        </a>
       </div>
     </article>
   );
