@@ -8,7 +8,7 @@ import { Reveal } from '../components/Reveal';
 export default function Resources() {
   usePageMeta(
     'Resources',
-    'My Little Corner of Resources: the books and tools Awuraama Dadson reads, uses and keeps coming back to.',
+    'My Little Corner of Resources: the books and tools Awuraama Dadson reads, uses, builds and keeps coming back to.',
   );
 
   return (
@@ -22,19 +22,28 @@ export default function Resources() {
           <p className="lead">The things I read, use and keep coming back to, gathered in one place for you.</p>
         </Reveal>
         <ul className="resources__list">
-          {resources.map((r) => (
+          {resources.map((r) => {
+            const external = /^https?:/.test(r.url);
+            return (
             <li key={r.name} className="resource">
-              <a href={r.url} target="_blank" rel="noopener noreferrer" className="piece__image" tabIndex={-1} aria-hidden="true">
-                <ImageFrame src={r.image} alt="" ratio="4 / 3" position="top" label={r.name} />
+              <a
+                href={r.url}
+                {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                className="piece__image"
+                tabIndex={-1}
+                aria-hidden="true"
+              >
+                <ImageFrame src={r.image} alt="" ratio="4 / 3" position={r.imagePosition ?? 'top'} label={r.name} />
               </a>
               <Reveal className="piece__caption">
                 <p className="piece__kind">{r.kind}</p>
                 <h2 className="piece__name">{r.name}</h2>
                 <p className="piece__desc">{r.description}</p>
-                <ArrowLink to={r.url}>Visit</ArrowLink>
+                <ArrowLink to={r.url}>{r.cta ?? 'Visit'}</ArrowLink>
               </Reveal>
             </li>
-          ))}
+            );
+          })}
         </ul>
       </div>
     </section>

@@ -117,19 +117,22 @@ html.is-studio, html.is-studio body, .page--studio { background: var(--studio); 
 
 /* ---------- Petalle: coming soon ---------- */
 .petalle-soon {
-  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(40px, 6vw, 104px); align-items: center;
+  display: grid; gap: clamp(48px, 6vw, 88px);
   padding-top: clamp(56px, 9vw, 140px); padding-bottom: var(--section);
 }
 .petalle-soon .lead { margin: 28px 0 20px; max-width: 30em; }
 .petalle-soon__note { margin: 0 0 36px; color: var(--ink-soft); line-height: 1.8; max-width: 32em; }
 .petalle-soon__links { display: flex; flex-wrap: wrap; gap: 20px 40px; }
-.petalle-soon__photo .frame { box-shadow: 0 50px 90px -50px rgba(43, 34, 29, 0.55); }
+.petalle-soon__text { max-width: 52em; }
+.petalle-soon__video { margin: 0; }
+.petalle-soon__video video {
+  display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--sand);
+  border: 1px solid var(--rule); box-shadow: 0 50px 90px -50px rgba(43, 34, 29, 0.55);
+}
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .writing__head { grid-template-columns: 1fr; gap: 28px; }
-  .petalle-soon { grid-template-columns: 1fr; }
-  .petalle-soon__photo { max-width: 440px; }
   .writing__book-grid { grid-template-columns: 1fr; }
   .writing__cover { max-width: 300px; }
   .project, .project--rev { grid-template-columns: 1fr; }

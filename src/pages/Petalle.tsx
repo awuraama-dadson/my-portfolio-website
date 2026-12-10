@@ -1,7 +1,6 @@
 import { usePageMeta } from '../hooks/usePageMeta';
 import { ArrowLink } from '../components/ArrowLink';
 import { Eyebrow } from '../components/Eyebrow';
-import { ImageFrame } from '../components/ImageFrame';
 import { Reveal } from '../components/Reveal';
 
 /** Where "Explore Petalle" leads until the app launches. */
@@ -35,16 +34,19 @@ export default function Petalle() {
           </div>
         </Reveal>
       </div>
-      <div className="petalle-soon__photo">
-        <ImageFrame
-          src="/images/petalle.jpg"
-          srcSet="/images/petalle-800.jpg 800w, /images/petalle.jpg 1200w"
-          sizes="(max-width: 960px) 90vw, 40vw"
-          alt="A preview of Petalle: today's three tasks, open on a laptop in a café"
-          ratio="4 / 5"
-          priority
+      <figure className="petalle-soon__video">
+        <video
+          src="/video/petalle-launch.mp4"
+          poster="/images/petalle-launch-poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          controls
+          preload="metadata"
+          aria-label="Petalle launch video: a preview of the app"
         />
-      </div>
+      </figure>
     </section>
   );
 }
