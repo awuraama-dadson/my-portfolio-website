@@ -259,10 +259,10 @@ function Entrepreneur() {
         </Reveal>
         <a className="entre__photo" href={site.petalle.url} aria-label="Explore Petalle">
           <ImageFrame
-            src="/images/petalle.jpg"
-            srcSet="/images/petalle-800.jpg 800w, /images/petalle.jpg 1200w"
+            src="/images/petalle-post.jpg"
+            srcSet="/images/petalle-post-800.jpg 800w, /images/petalle-post.jpg 1200w"
             sizes="(max-width: 960px) 90vw, 40vw"
-            alt="The Petalle app open on a laptop in a café, showing today's three tasks"
+            alt="Petalle's today view, with two of today's three things done, beside a laptop and notebook in a café"
             ratio="4 / 5"
           />
         </a>
