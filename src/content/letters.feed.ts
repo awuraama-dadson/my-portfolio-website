@@ -3,6 +3,12 @@ import type { FeedLetter } from '../lib/substack';
 
 export const feedLetters: FeedLetter[] = [
   {
+    "title": "You need to cut these 4 things before 2027",
+    "excerpt": "Because honestly, the quality of your next year depends on what you're willing to let go of.",
+    "date": "2026-12-12",
+    "url": "https://awuraamadadson.substack.com/p/you-need-to-cut-these-4-things-before"
+  },
+  {
     "title": "How to win in 2027",
     "excerpt": "Why not make this the year you actually change your life?",
     "date": "2026-12-04",
