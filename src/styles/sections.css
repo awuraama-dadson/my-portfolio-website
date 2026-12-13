@@ -274,7 +274,8 @@ html.motion .dimensions__cue-arrow { animation: cue-bob 2.2s var(--ease) infinit
   .hero__title .line--indent { padding-left: 0.6em; }
   .book__cover { max-width: 230px; }
   /* Phones: the writing photo spans the full width of the screen, edge to edge. */
-  .writer__photo { max-width: none; margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); }
+  /* Phones: the letters come first, then the photo. */
+  .writer__photo { order: 2; max-width: none; margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); }
   .writer__photo figcaption { padding: 0 var(--gutter); }
   .letters__item { padding-right: 0; }
   .letters__arrow { display: none; }

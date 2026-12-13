@@ -64,8 +64,7 @@ function Engineer() {
           <p>
             Plot twist: I have a degree in Chemical Engineering, but somewhere along the way, I fell down the rabbit
             hole of software development and decided I wasn't done learning. I'm a self-taught developer who loves
-            building things, experimenting with code, figuring out how stuff works, and occasionally breaking things
-            just to fix them again. I'm constantly learning, creating, and finding new ways to turn random ideas into
+            building things and experimenting with code. I'm constantly learning, creating, and finding new ways to turn random ideas into
             actual things on the internet. Safe to say, my curiosity doesn't stick to one lane!
           </p>
           <ArrowLink to="/portfolio">Explore my tech portfolio</ArrowLink>
