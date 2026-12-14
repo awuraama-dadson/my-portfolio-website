@@ -1,6 +1,7 @@
 import { usePageMeta } from '../hooks/usePageMeta';
 import { ArrowLink } from '../components/ArrowLink';
 import { Eyebrow } from '../components/Eyebrow';
+import { MailerLiteButton } from '../components/MailerLiteButton';
 import { Reveal } from '../components/Reveal';
 
 /** Where "Explore Petalle" leads until the app launches. */
@@ -25,9 +26,12 @@ export default function Petalle() {
             daily tasks and bigger visions, together in one place.
           </p>
           <p className="petalle-soon__note">
-            I'm still building it, one little step at a time. Follow along and you'll be the first to know when the
-            doors open.
+            I'm still building it, one little step at a time. Join the waitlist and you'll be the first to know when
+            the doors open.
           </p>
+          <div id="waitlist" className="petalle-soon__waitlist">
+            <MailerLiteButton formId="oxj8Oo">Join the waitlist</MailerLiteButton>
+          </div>
           <div className="petalle-soon__links">
             <ArrowLink to="/petalle#follow">Follow along for the launch</ArrowLink>
             <ArrowLink to="/">Return home</ArrowLink>

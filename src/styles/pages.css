@@ -122,6 +122,7 @@ html.is-studio, html.is-studio body, .page--studio { background: var(--studio); 
 }
 .petalle-soon .lead { margin: 28px 0 20px; max-width: 30em; }
 .petalle-soon__note { margin: 0 0 36px; color: var(--ink-soft); line-height: 1.8; max-width: 32em; }
+.petalle-soon__waitlist { margin: 0 0 40px; max-width: 32em; scroll-margin-top: calc(var(--nav-h) + 24px); }
 .petalle-soon__links { display: flex; flex-wrap: wrap; gap: 20px 40px; }
 .petalle-soon__text { max-width: 52em; }
 .petalle-soon__video { margin: 0; }
