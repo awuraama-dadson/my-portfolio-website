@@ -186,7 +186,8 @@ html.motion .dimensions__cue-arrow { animation: cue-bob 2.2s var(--ease) infinit
   font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-muted);
 }
 
-/* 03 Entrepreneur */
+/* 02 Entrepreneur */
+.dim--entrepreneur { border-top: 1px solid var(--rule); }
 .entre__photo { grid-column: 8 / span 5; display: block; }
 .entre__photo .frame { box-shadow: 0 50px 90px -50px rgba(43, 34, 29, 0.55); }
 .entre__photo .frame img { transition: transform 1.4s var(--ease); }

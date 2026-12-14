@@ -5,9 +5,9 @@
 export const site = {
   name: 'Awuraama Dadson',
   statement: 'Building, creating and becoming.',
-  roles: 'Engineer, Author, Writer, Creator & Entrepreneur',
+  roles: 'Engineer, Entrepreneur, Author, Writer & Creator',
   description:
-    'Engineer, author, writer, creator and entrepreneur, interested in ideas, creativity, personal growth and intentional living.',
+    'Engineer, entrepreneur, author, writer and creator, interested in ideas, creativity, personal growth and intentional living.',
 
   // PLACEHOLDER: replace with your professional email when you have one.
   email: 'awuraama12dadson@gmail.com',

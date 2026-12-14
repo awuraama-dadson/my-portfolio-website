@@ -44,8 +44,8 @@ export function Dimensions() {
       </div>
 
       <Engineer />
-      <Author />
       <Entrepreneur />
+      <Author />
       <Writer />
       <Creator />
     </section>
@@ -83,7 +83,7 @@ function Author() {
     <article className="dim dim--author" aria-labelledby="dim-author">
       <div className="container">
         <Reveal>
-          <Eyebrow num="02" className="center">The Author</Eyebrow>
+          <Eyebrow num="03" className="center">The Author</Eyebrow>
         </Reveal>
         <div className="book">
           <Reveal className="book__title-col">
@@ -242,7 +242,7 @@ function Entrepreneur() {
     <article className="dim dim--entrepreneur" aria-labelledby="dim-entrepreneur">
       <div className="container dim__grid">
         <Reveal className="dim__text">
-          <Eyebrow num="03">The Entrepreneur</Eyebrow>
+          <Eyebrow num="02">The Entrepreneur</Eyebrow>
           <h3 id="dim-entrepreneur" className="display-3">
             Meet <em>Petalle.</em>
           </h3>

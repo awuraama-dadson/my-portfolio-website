@@ -12,7 +12,7 @@ export function Footer() {
               Awuraama <em>Dadson</em>
             </p>
             <p className="footer__statement">
-              Engineer, author, writer, creator and entrepreneur. Building, creating and becoming, one chapter at a time.
+              Engineer, entrepreneur, author, writer and creator. Building, creating and becoming, one chapter at a time.
             </p>
             <a className="footer__email" href={`mailto:${site.email}`}>
               {site.email}
