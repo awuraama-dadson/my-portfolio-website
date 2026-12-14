@@ -32,6 +32,9 @@
       n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
       (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
       ml('account', '2419897');
+      // Never open pop-ups by themselves (MailerLite's timer, scroll or exit triggers): they open only from a
+      // sign-up button, such as the Petalle waitlist button.
+      ml('enablePopups', false);
     </script>
     <!-- End MailerLite Universal -->
   </head>
