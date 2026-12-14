@@ -24,7 +24,7 @@ export function Hero() {
           <Reveal delay={150} className="hero__lower">
             <p className="hero__intro">
               I'm <span className="hero__name">Awuraama</span> Dadson:{' '}
-              <strong>an engineer, entrepreneur, author and writer</strong> obsessed with personal development,
+              <strong>an engineer, entrepreneur, author, writer and creator</strong> obsessed with personal development,
               growth, manifestation and intentional living. This is a home for what I build, what I write, and what I'm
               learning on the way to becoming.
             </p>
