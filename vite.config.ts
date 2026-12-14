@@ -59,4 +59,10 @@ export default defineConfig({
     feedApi('/api/videos', fetchYouTubeVideos),
     bookSite(),
   ],
+  server: {
+    // The project lives in iCloud-synced Documents. iCloud's background syncing fires file events on files
+    // nobody edited, which made Vite restart in a loop and the page never load. Polling only notices real
+    // edits (a changed modified time).
+    watch: { usePolling: true, interval: 500 },
+  },
 });
