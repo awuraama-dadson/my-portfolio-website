@@ -4,7 +4,7 @@ import type { Video } from '../lib/youtube';
 export const savedVideos: Video[] = [
   {
     "id": "JLCmS_0SaDc",
-    "title": "You’ve been lied to about manifestation",
+    "title": "These manifestation myths are holding you back",
     "url": "https://www.youtube.com/watch?v=JLCmS_0SaDc",
     "published": "2026-12-11T02:00:02+00:00",
     "thumbnail": "https://i.ytimg.com/vi/JLCmS_0SaDc/hq720.jpg",
