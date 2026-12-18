@@ -3,6 +3,12 @@ import type { FeedLetter } from '../lib/substack';
 
 export const feedLetters: FeedLetter[] = [
   {
+    "title": "How I'm Training My Brain to Think Beyond My Current Reality",
+    "excerpt": "I’m in the business of renovating my mindset",
+    "date": "2026-12-17",
+    "url": "https://awuraamadadson.substack.com/p/how-im-training-my-brain-to-think"
+  },
+  {
     "title": "You need to cut these 4 things before 2027",
     "excerpt": "Because honestly, the quality of your next year depends on what you're willing to let go of.",
     "date": "2026-12-12",
