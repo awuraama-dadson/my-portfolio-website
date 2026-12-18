@@ -3,6 +3,14 @@ import type { Video } from '../lib/youtube';
 
 export const savedVideos: Video[] = [
   {
+    "id": "S8beUMml3Ic",
+    "title": "Give me just 12 minutes, and I’ll make 2027 your BEST YEAR yet",
+    "url": "https://www.youtube.com/watch?v=S8beUMml3Ic",
+    "published": "2026-12-18T01:45:27+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/S8beUMml3Ic/hq720.jpg",
+    "fallback": "https://i.ytimg.com/vi/S8beUMml3Ic/hqdefault.jpg"
+  },
+  {
     "id": "JLCmS_0SaDc",
     "title": "These manifestation myths are holding you back",
     "url": "https://www.youtube.com/watch?v=JLCmS_0SaDc",
@@ -25,13 +33,5 @@ export const savedVideos: Video[] = [
     "published": "2026-11-27T01:00:35+00:00",
     "thumbnail": "https://i.ytimg.com/vi/bBwLW1tY53k/hq720.jpg",
     "fallback": "https://i.ytimg.com/vi/bBwLW1tY53k/hqdefault.jpg"
-  },
-  {
-    "id": "31xIiYm2AZ0",
-    "title": "how to stop being a victim | mindset shifts to take control of your life",
-    "url": "https://www.youtube.com/watch?v=31xIiYm2AZ0",
-    "published": "2026-11-20T00:30:17+00:00",
-    "thumbnail": "https://i.ytimg.com/vi/31xIiYm2AZ0/hq720.jpg",
-    "fallback": "https://i.ytimg.com/vi/31xIiYm2AZ0/hqdefault.jpg"
   }
 ];
