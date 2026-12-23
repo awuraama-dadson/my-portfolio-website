@@ -4,7 +4,7 @@ import type { Video } from '../lib/youtube';
 export const savedVideos: Video[] = [
   {
     "id": "S8beUMml3Ic",
-    "title": "Give me just 12 minutes, and I’ll make 2027 your BEST YEAR yet",
+    "title": "Lock in: Make 2027 your best year yet",
     "url": "https://www.youtube.com/watch?v=S8beUMml3Ic",
     "published": "2026-12-18T01:45:27+00:00",
     "thumbnail": "https://i.ytimg.com/vi/S8beUMml3Ic/hq720.jpg",
