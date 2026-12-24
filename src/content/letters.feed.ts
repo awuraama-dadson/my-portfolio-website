@@ -3,6 +3,12 @@ import type { FeedLetter } from '../lib/substack';
 
 export const feedLetters: FeedLetter[] = [
   {
+    "title": "Got a Fixed Mindset? Don’t know? Let me give you 5 Signs to Look Out For",
+    "excerpt": "Oh and also, tell you how to shift to a Growth Mindset",
+    "date": "2026-12-24",
+    "url": "https://awuraamadadson.substack.com/p/got-a-fixed-mindset-dont-know-let"
+  },
+  {
     "title": "How I'm Training My Brain to Think Beyond My Current Reality",
     "excerpt": "I’m in the business of renovating my mindset",
     "date": "2026-12-17",
