@@ -3,6 +3,14 @@ import type { Video } from '../lib/youtube';
 
 export const savedVideos: Video[] = [
   {
+    "id": "cZJkMShMXT4",
+    "title": "If You Want 2027 to Be Different, Quit These 4 Things",
+    "url": "https://www.youtube.com/watch?v=cZJkMShMXT4",
+    "published": "2026-12-25T07:45:11+00:00",
+    "thumbnail": "https://i.ytimg.com/vi/cZJkMShMXT4/hq720.jpg",
+    "fallback": "https://i.ytimg.com/vi/cZJkMShMXT4/hqdefault.jpg"
+  },
+  {
     "id": "S8beUMml3Ic",
     "title": "Lock in: Make 2027 your best year yet",
     "url": "https://www.youtube.com/watch?v=S8beUMml3Ic",
@@ -25,13 +33,5 @@ export const savedVideos: Video[] = [
     "published": "2026-12-04T01:30:28+00:00",
     "thumbnail": "https://i.ytimg.com/vi/2nbLwjbz918/hq720.jpg",
     "fallback": "https://i.ytimg.com/vi/2nbLwjbz918/hqdefault.jpg"
-  },
-  {
-    "id": "bBwLW1tY53k",
-    "title": "Want to Be Luckier? Start Doing These 4 Things",
-    "url": "https://www.youtube.com/watch?v=bBwLW1tY53k",
-    "published": "2026-11-27T01:00:35+00:00",
-    "thumbnail": "https://i.ytimg.com/vi/bBwLW1tY53k/hq720.jpg",
-    "fallback": "https://i.ytimg.com/vi/bBwLW1tY53k/hqdefault.jpg"
   }
 ];
